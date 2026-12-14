@@ -1,0 +1,138 @@
+{
+ "time": "20261212_020235",
+ "detector": "model",
+ "model": {
+  "features": [
+   "resid_mm",
+   "dload_J4_wrist_flex"
+  ],
+  "mean": [
+   1.4231722621902476,
+   3.8878677058353315
+  ],
+  "cov": [
+   [
+    2.0860942436199412,
+    -2.0413088901144634
+   ],
+   [
+    -2.0413088901144634,
+    10.989072078601867
+   ]
+  ],
+  "threshold": 2.9335284806187163,
+  "smooth": 5,
+  "one_sided": true,
+  "directions": [
+   1.0,
+   1.0
+  ],
+  "fitted": "2026-12-12 02:02",
+  "files": [
+   "approach_v2_20261212_012130.csv"
+  ],
+  "n_free_runs": 20,
+  "check": {
+   "false_alarms": "1/20",
+   "felt": "12/12",
+   "median_felt_at_mm": 14.8
+  }
+ },
+ "trials": [
+  {
+   "trial": 1,
+   "xyz": [
+    0.18,
+    0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 53.9,
+   "why": null,
+   "score": null,
+   "max_score": 1.91,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 2,
+   "xyz": [
+    0.24,
+    -0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 56.5,
+   "why": null,
+   "score": null,
+   "max_score": 1.64,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 3,
+   "xyz": [
+    0.19,
+    0.08,
+    0.045
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 46.1,
+   "why": null,
+   "score": null,
+   "max_score": 0.56,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 4,
+   "xyz": [
+    0.25,
+    0.04,
+    0.05
+   ],
+   "pitch": 80,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 54.3,
+   "why": null,
+   "score": null,
+   "max_score": 1.13,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 5,
+   "xyz": [
+    0.15,
+    -0.05,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 48.8,
+   "why": null,
+   "score": null,
+   "max_score": 1.57,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  }
+ ]
+}

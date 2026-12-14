@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hand Recorder</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; background: #111; color: #eee; margin: 0; padding: 24px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 16px; }
+  table { border-collapse: collapse; margin: 12px 0 20px; }
+  td { padding: 4px 16px 4px 0; }
+  .ok { color: #6d6; } .bad { color: #f66; } .wait { color: #aaa; }
+  button { font-size: 22px; padding: 14px 28px; border-radius: 10px; border: 0; background: #2a7; color: #fff; }
+  button:disabled { background: #555; }
+  select { font-size: 18px; padding: 4px; }
+  ol { padding-left: 22px; } #log { font: 14px monospace; color: #aaa; white-space: pre-wrap; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hand recorder</h1>
+  <table>
+    <tr><td>Server</td><td id="server" class="wait">checking…</td></tr>
+    <tr><td>WebXR</td><td id="xr" class="wait">checking…</td></tr>
+    <tr><td>AR (passthrough)</td><td id="ar" class="wait">checking…</td></tr>
+    <tr><td>Kind of take</td><td id="kind" class="wait">–</td></tr>
+  </table>
+  <p>Pinch button hand:
+    <select id="control"><option value="left">left</option><option value="right">right</option></select>
+    (the other hand moves the object)</p>
+  <button id="start" disabled>Start</button>
+  <ol>
+    <li>Calibrate: touch tape mark 1 (origin), 2 (towards the robot) and 3 (to the side) with the moving hand's index finger. Pinch with the other hand at each mark.</li>
+    <li>Pinch to start a take, slide the object on the desk for 30 s, pinch to stop.</li>
+    <li>Listen for the verdict. Exit the session to recalibrate.</li>
+  </ol>
+  <p>Colours in the headset: blue = calibrating, faint green = ready, red = recording.</p>
+  <div id="log"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

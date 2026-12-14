@@ -1,0 +1,28 @@
+# environments and tools
+.venv-lerobot/
+.lerobot-tools/
+platform-tools-latest-windows/
+platform-tools-latest-windows.zip
+__pycache__/
+*.pyc
+
+# personal daily lab notes (the public summary is README.md)
+LAB_NOTES.md
+
+# camera pictures of my desk/hands/screens (privacy)
+10_desk_memory/empty_desk.png
+10_desk_memory/results/*.png
+
+# raw hand-tracking recordings
+1_recording_scripts/recordings/
+
+# third-party model file (download separately)
+5_webcam/hand_landmarker.task
+
+# discarded calibration files
+*_BAD_*.json
+
+# raw full-resolution clips (the README uses the small versions in 0_assets/readme)
+0_assets/mp4_format/
+
+LAB_NOTES.md

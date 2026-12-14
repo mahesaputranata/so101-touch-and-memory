@@ -1,0 +1,9 @@
+{
+  "offsets_deg": {
+    "shoulder_lift": -2.2,
+    "elbow_flex": -15.5,
+    "wrist_flex": 10.6
+  },
+  "source": "fit to grid run results/grid_20261204_1001.csv (joint angles rebuilt from positions); grid RMS 13.5 -> 5.8 mm in the fit",
+  "note": "real joint angle = servo reading + offset. Elbow and wrist offsets partly cancel and are not well separated by straight-down data. Delete this file to turn the correction off."
+}

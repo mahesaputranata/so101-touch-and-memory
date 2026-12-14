@@ -1,0 +1,4 @@
+spot,put_x_mm,put_y_mm,seen,seen_x_mm,seen_y_mm,hold_along_mm,hold_side_mm,pick_x_mm,pick_y_mm,pick,touch
+1,180.0,40.0,yes,174.6,88.3,5.2,48.3,177.6,39.0,held,16.9
+2,220.0,-50.0,yes,231.7,-12.8,3.2,38.9,209.8,-56.9,held,15.2
+3,160.0,-30.0,yes,161.5,16.8,-7.2,46.3,146.7,-30.3,held,21.3

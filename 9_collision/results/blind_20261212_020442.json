@@ -1,0 +1,233 @@
+{
+ "time": "20261212_020442",
+ "detector": "model",
+ "model": {
+  "features": [
+   "resid_mm",
+   "dload_J4_wrist_flex"
+  ],
+  "mean": [
+   1.4231722621902476,
+   3.8878677058353315
+  ],
+  "cov": [
+   [
+    2.0860942436199412,
+    -2.0413088901144634
+   ],
+   [
+    -2.0413088901144634,
+    10.989072078601867
+   ]
+  ],
+  "threshold": 2.9335284806187163,
+  "smooth": 5,
+  "one_sided": true,
+  "directions": [
+   1.0,
+   1.0
+  ],
+  "fitted": "2026-12-12 02:02",
+  "files": [
+   "approach_v2_20261212_012130.csv"
+  ],
+  "n_free_runs": 20,
+  "check": {
+   "false_alarms": "1/20",
+   "felt": "12/12",
+   "median_felt_at_mm": 14.8
+  }
+ },
+ "trials": [
+  {
+   "trial": 1,
+   "xyz": [
+    0.18,
+    0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 54.3,
+   "why": null,
+   "score": null,
+   "max_score": 2.26,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 2,
+   "xyz": [
+    0.24,
+    -0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 57.3,
+   "why": null,
+   "score": null,
+   "max_score": 1.71,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 3,
+   "xyz": [
+    0.19,
+    0.08,
+    0.045
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 50.0,
+   "why": null,
+   "score": null,
+   "max_score": 2.54,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 4,
+   "xyz": [
+    0.25,
+    0.04,
+    0.05
+   ],
+   "pitch": 80,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 55.4,
+   "why": null,
+   "score": null,
+   "max_score": 2.93,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 5,
+   "xyz": [
+    0.15,
+    -0.05,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "air",
+   "guess": "air",
+   "correct": true,
+   "travel_mm": 48.6,
+   "why": null,
+   "score": null,
+   "max_score": 1.33,
+   "threshold": 2.93,
+   "resid_mm": null,
+   "note": ""
+  },
+  {
+   "trial": 6,
+   "xyz": [
+    0.18,
+    0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "hand",
+   "guess": "contact",
+   "correct": true,
+   "travel_mm": 29.2,
+   "why": "model",
+   "score": 3.37,
+   "max_score": 3.37,
+   "threshold": 2.93,
+   "resid_mm": 2.27,
+   "note": "it hits my index finger"
+  },
+  {
+   "trial": 7,
+   "xyz": [
+    0.24,
+    -0.03,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "hand",
+   "guess": "contact",
+   "correct": true,
+   "travel_mm": 21.2,
+   "why": "model",
+   "score": 3.59,
+   "max_score": 3.59,
+   "threshold": 2.93,
+   "resid_mm": 7.19,
+   "note": "index finger"
+  },
+  {
+   "trial": 8,
+   "xyz": [
+    0.19,
+    0.08,
+    0.045
+   ],
+   "pitch": 90,
+   "truth": "hand",
+   "guess": "contact",
+   "correct": true,
+   "travel_mm": 18.4,
+   "why": "model",
+   "score": 3.47,
+   "max_score": 3.47,
+   "threshold": 2.93,
+   "resid_mm": 6.2,
+   "note": "my entire hand"
+  },
+  {
+   "trial": 9,
+   "xyz": [
+    0.25,
+    0.04,
+    0.05
+   ],
+   "pitch": 80,
+   "truth": "object",
+   "guess": "contact",
+   "correct": true,
+   "travel_mm": 28.8,
+   "why": "model",
+   "score": 3.1,
+   "max_score": 3.1,
+   "threshold": 2.93,
+   "resid_mm": 6.25,
+   "note": ""
+  },
+  {
+   "trial": 10,
+   "xyz": [
+    0.15,
+    -0.05,
+    0.04
+   ],
+   "pitch": 90,
+   "truth": "object",
+   "guess": "contact",
+   "correct": true,
+   "travel_mm": 18.8,
+   "why": "model",
+   "score": 3.26,
+   "max_score": 3.26,
+   "threshold": 2.93,
+   "resid_mm": 3.16,
+   "note": "ball"
+  }
+ ]
+}
