@@ -55,17 +55,29 @@ guard stops the jaws before the desk), too high (out of reach from above), too f
 ## How it works
 
 ```
- Quest 3 hand tracking ──► where is the ball? (thumb-index pinch, 3D)
-                              │
- Episodic memory ─────────► which grasp direction worked here before? how wide is this object?
-                              │
- Planner (IK + sag correction) ──► approach from above
-                              │
- Collision guard ──────────► slow final descent; joint lag + wrist load checked against a
-                              │  learned "free air" model → stop, back off, rotate, retry
- Gripper touch ────────────► did the jaws close on something? is it still held?
-                              │
- Memory ◄──────────────────── outcome + reason (held / aim off / edge grip / bumped into something)
+┌──────────────────────────────┐
+│   Quest 3 Hand Tracking      │──► 3D target position (thumb-index pinch)
+└──────────────┬───────────────┘
+               ▼
+┌──────────────────────────────┐
+│   Episodic Memory            │◄── ┐  Lookup grasp direction & learned object width
+└──────────────┬───────────────┘    │
+               ▼                    │
+┌──────────────────────────────┐    │
+│   Planner (IK + Sag Comp.)   │──► │   Approach trajectory from above
+└──────────────┬───────────────┘    │
+               ▼                    │
+┌──────────────────────────────┐    │
+│   Collision Guard            │──► │   2 cm/s descent; check joint lag & wrist load
+└──────────────┬───────────────┘    │   (on anomaly: stop → back off → rotate → retry)
+               ▼                    │
+┌──────────────────────────────┐    │
+│   Gripper Touch              │──► │   Confirm jaw closure & object retention
+└──────────────┬───────────────┘    │
+               ▼                    │
+┌──────────────────────────────┐    │
+│   Outcome & Failure Log      │────┘   Record: held / aim off / edge grip / bumped
+└──────────────────────────────┘
 ```
 
 ### Highlights
