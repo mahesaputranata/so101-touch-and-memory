@@ -19,8 +19,8 @@ and uses that record to take objects from a person's hand more reliably.**
 
 ## The idea
 
-Most hobby arms do one of two things: they replay a human demonstration (teleoperation, imitation
-learning), or they rely on a camera for everything. This project asks a different question:
+Teleoperation and imitation learning teach a robot what to do. This project asks what a cheap arm can learn from its own 
+sensing and its own record of attempts, and where it still needs a camera.
 
 **How far can a cheap arm get with sensing it already has (servo position and load) plus a memory of its
 own attempts? And where exactly does it need a camera?**
