@@ -158,9 +158,3 @@ Python 3.12, LeRobot 0.7.0, numpy, OpenCV, MediaPipe. From the project folder, a
 
 The MediaPipe hand model (`5_webcam/hand_landmarker.task`) is not included. Download it from Google's
 MediaPipe model page.
-
----
-
-**How this was built:** I designed the system, built and debugged the hardware, ran and judged every
-experiment, and made the decisions at each step. Most of the code was written with an AI coding agent
-(Claude Code) under my direction.
